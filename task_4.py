@@ -96,11 +96,6 @@ def build_heap_tree(heap, index=0):
 
 
 #Test
-# Бінарна купа
 heap = [0, 4, 1, 5, 10, 3]
-
-# Побудова дерева
 root = build_heap_tree(heap)
-
-# Візуалізація
 draw_tree(root)
